@@ -1,18 +1,23 @@
+<div align="center">
+  <img src="https://assethoard.com/hero/assethoard-hero.png" alt="Asset Hoard" width="700">
+  
+  <p><em>One library. Everything visible.</em></p>
+</div>
+
+---
+
 ## Asset Hoard
 
 A local-first desktop asset manager for indie game developers and digital artists.
 Built in Rust with Tauri. Runs on Windows, macOS, and Linux. No cloud, no accounts,
 no subscription.
 
-**One library. Everything visible.**
-
 ### Links
 
 - Website: [assethoard.com](https://assethoard.com)
-- Download (open beta): [assethoard.com/download](https://assethoard.com/downloads)
+- Download (open beta): [assethoard.com/download](https://assethoard.com/download)
 - Discord: [discord.gg/e6MW7hDSAp](https://discord.gg/e6MW7hDSAp)
 - Reddit: [r/assethoard](https://www.reddit.com/r/assethoard)
-- Mastadon [mastadon](https://mastodon.gamedev.place/@assethoard)
 
 ### What lives here
 
