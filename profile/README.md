@@ -9,9 +9,10 @@ no subscription.
 ### Links
 
 - Website: [assethoard.com](https://assethoard.com)
-- Download (open beta): [assethoard.com/download](https://assethoard.com/download)
+- Download (open beta): [assethoard.com/download](https://assethoard.com/downloads)
 - Discord: [discord.gg/e6MW7hDSAp](https://discord.gg/e6MW7hDSAp)
 - Reddit: [r/assethoard](https://www.reddit.com/r/assethoard)
+- Mastadon [mastadon](https://mastodon.gamedev.place/@assethoard)
 
 ### What lives here
 
